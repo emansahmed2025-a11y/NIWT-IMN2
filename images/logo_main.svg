@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NIWT-IMN logo wordmark on transparent bg, brand colors -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="goldG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E6B84F"/>
+      <stop offset="50%" stop-color="#D4A64A"/>
+      <stop offset="100%" stop-color="#A66B32"/>
+    </linearGradient>
+    <linearGradient id="navyG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#092B59"/>
+      <stop offset="100%" stop-color="#012a60"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Outer cartouche oval -->
+  <ellipse cx="300" cy="100" rx="280" ry="85" fill="none" stroke="url(#goldG)" stroke-width="2" filter="url(#glow)"/>
+  <ellipse cx="300" cy="100" rx="270" ry="78" fill="none" stroke="url(#goldG)" stroke-width="0.6" opacity="0.6"/>
+  <!-- Sun disc with wings decoration top -->
+  <circle cx="300" cy="40" r="10" fill="url(#goldG)" stroke="#092B59" stroke-width="0.8"/>
+  <circle cx="300" cy="40" r="4" fill="#092B59"/>
+  <!-- Wing lines left -->
+  <path d="M285 38 Q200 25 130 35 Q180 38 230 42 Q260 42 285 42" fill="url(#goldG)" opacity="0.85"/>
+  <!-- Wing lines right -->
+  <path d="M315 38 Q400 25 470 35 Q420 38 370 42 Q340 42 315 42" fill="url(#goldG)" opacity="0.85"/>
+  <!-- NIWT-IMN wordmark -->
+  <text x="300" y="115" font-family="Cinzel, Georgia, serif" font-size="48" font-weight="700"
+        text-anchor="middle" fill="url(#goldG)" letter-spacing="4" filter="url(#glow)">NIWT-IMN</text>
+  <!-- Subtitle -->
+  <text x="300" y="150" font-family="Cormorant Garamond, Georgia, serif" font-size="14"
+        text-anchor="middle" fill="#E6B84F" letter-spacing="6">EGYPTIAN HERITAGE RESTAURANT</text>
+  <!-- Decorative dots -->
+  <circle cx="80" cy="100" r="3" fill="url(#goldG)"/>
+  <circle cx="520" cy="100" r="3" fill="url(#goldG)"/>
+  <circle cx="90" cy="115" r="2" fill="url(#goldG)" opacity="0.7"/>
+  <circle cx="510" cy="115" r="2" fill="url(#goldG)" opacity="0.7"/>
+  <!-- Ankh symbols left and right -->
+  <g transform="translate(50, 100)">
+    <circle cx="0" cy="-5" r="4" fill="none" stroke="url(#goldG)" stroke-width="1.5"/>
+    <line x1="0" y1="-1" x2="0" y2="10" stroke="url(#goldG)" stroke-width="1.5"/>
+    <line x1="-4" y1="4" x2="4" y2="4" stroke="url(#goldG)" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(550, 100)">
+    <circle cx="0" cy="-5" r="4" fill="none" stroke="url(#goldG)" stroke-width="1.5"/>
+    <line x1="0" y1="-1" x2="0" y2="10" stroke="url(#goldG)" stroke-width="1.5"/>
+    <line x1="-4" y1="4" x2="4" y2="4" stroke="url(#goldG)" stroke-width="1.5"/>
+  </g>
+</svg>

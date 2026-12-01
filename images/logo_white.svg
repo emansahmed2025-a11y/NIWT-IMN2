@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- White version of NIWT-IMN logo for dark backgrounds -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="goldW" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5D78A"/>
+      <stop offset="100%" stop-color="#D4A64A"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="100" rx="280" ry="85" fill="none" stroke="url(#goldW)" stroke-width="2"/>
+  <ellipse cx="300" cy="100" rx="270" ry="78" fill="none" stroke="url(#goldW)" stroke-width="0.6" opacity="0.6"/>
+  <circle cx="300" cy="40" r="10" fill="url(#goldW)"/>
+  <circle cx="300" cy="40" r="4" fill="#092B59"/>
+  <path d="M285 38 Q200 25 130 35 Q180 38 230 42 Q260 42 285 42" fill="url(#goldW)" opacity="0.85"/>
+  <path d="M315 38 Q400 25 470 35 Q420 38 370 42 Q340 42 315 42" fill="url(#goldW)" opacity="0.85"/>
+  <text x="300" y="115" font-family="Cinzel, Georgia, serif" font-size="48" font-weight="700"
+        text-anchor="middle" fill="url(#goldW)" letter-spacing="4">NIWT-IMN</text>
+  <text x="300" y="150" font-family="Cormorant Garamond, Georgia, serif" font-size="14"
+        text-anchor="middle" fill="#F5D78A" letter-spacing="6">EGYPTIAN HERITAGE RESTAURANT</text>
+  <circle cx="80" cy="100" r="3" fill="url(#goldW)"/>
+  <circle cx="520" cy="100" r="3" fill="url(#goldW)"/>
+  <g transform="translate(50, 100)" fill="none" stroke="url(#goldW)" stroke-width="1.5">
+    <circle cx="0" cy="-5" r="4"/>
+    <line x1="0" y1="-1" x2="0" y2="10"/>
+    <line x1="-4" y1="4" x2="4" y2="4"/>
+  </g>
+  <g transform="translate(550, 100)" fill="none" stroke="url(#goldW)" stroke-width="1.5">
+    <circle cx="0" cy="-5" r="4"/>
+    <line x1="0" y1="-1" x2="0" y2="10"/>
+    <line x1="-4" y1="4" x2="4" y2="4"/>
+  </g>
+</svg>

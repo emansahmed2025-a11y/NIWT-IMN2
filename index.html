@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NIWT-IMN — Egyptian Heritage Restaurant in Luxor. Authentic Egyptian cuisine in an atmosphere inspired by the timeless heritage of Thebes." />
+  <meta name="theme-color" content="#151515" />
+  <title>NIWT-IMN — Egyptian Heritage Restaurant | Luxor</title>
+
+  <!-- ===== FONTS ===== -->
+  <!-- English: serif headings (Cormorant Garamond, Cinzel) + sans body (Inter, Montserrat) -->
+  <!-- Arabic: Cairo + Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Cairo:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- ===== STYLES ===== -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ===== FAVICON (uses emblem) ===== -->
+  <link rel="icon" type="image/png" href="images/logo/niwt-imn-emblem.png" />
+</head>
+<body>
+
+  <!-- ============================================================
+       PAGE LOADER
+       ============================================================ -->
+  <div id="loader" class="loader">
+    <div class="loader__emblem">
+      <img src="images/logo/niwt-imn-emblem.png" alt="NIWT-IMN" />
+    </div>
+    <div class="loader__bar"><span></span></div>
+  </div>
+
+  <!-- ============================================================
+       NAVIGATION
+       - Sticky, transparent over hero, solid on scroll
+       - Logo on the left, links center, language switcher right
+       - Mobile hamburger
+       ============================================================ -->
+  <header id="nav" class="nav">
+    <div class="nav__inner">
+
+      <!-- Logo -->
+      <a href="#home" class="nav__logo">
+        <img src="images/logo/niwt-imn-emblem.png" alt="NIWT-IMN emblem" class="nav__logo-img" />
+        <span class="nav__logo-text">NIWT-IMN</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <nav class="nav__links" id="navLinks">
+        <a href="#home"            data-en="Home"         data-ar="الرئيسية">Home</a>
+        <a href="#about"           data-en="About"        data-ar="من نحن">About</a>
+        <a href="#menu"            data-en="Menu"         data-ar="القائمة">Menu</a>
+        <a href="#gallery"         data-en="Gallery"      data-ar="المعرض">Gallery</a>
+        <a href="#reservations"    data-en="Reservations" data-ar="الحجز">Reservations</a>
+        <a href="#contact"         data-en="Contact"      data-ar="اتصل بنا">Contact</a>
+      </nav>
+
+      <!-- Right side: language switcher + hamburger -->
+      <div class="nav__actions">
+        <div class="lang-switch" id="langSwitch">
+          <button class="lang-switch__btn is-active" data-lang="en">EN</button>
+          <span class="lang-switch__sep">|</span>
+          <button class="lang-switch__btn" data-lang="ar">ع</button>
+        </div>
+        <button class="nav__burger" id="burger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO  (id="home")
+       ============================================================ -->
+  <section id="home" class="hero">
+    <div class="hero__bg" style="background-image:url('images/backgrounds/hero-main.jpg');"></div>
+    <div class="hero__overlay"></div>
+
+    <!-- Floating decorative lotus emblems -->
+    <div class="hero__decor hero__decor--left" aria-hidden="true">
+      <img src="images/decorative/lotus-divider.png" alt="" />
+    </div>
+    <div class="hero__decor hero__decor--right" aria-hidden="true">
+      <img src="images/decorative/lotus-divider.png" alt="" />
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__emblem">
+        <img src="images/logo/niwt-imn-emblem.png" alt="NIWT-IMN emblem" />
+      </div>
+
+      <p class="hero__eyebrow" data-en="LUXOR · EGYPT" data-ar="الأقصر · مصر">LUXOR · EGYPT</p>
+
+      <h1 class="hero__title">
+        <span data-en="Discover the Taste of" data-ar="اكتشف مذاق">Discover the Taste of</span>
+        <span class="hero__title-accent" data-en="Ancient Egypt" data-ar="مصر القديمة">Ancient Egypt</span>
+      </h1>
+
+      <p class="hero__sub" data-en="Experience authentic Egyptian cuisine in an atmosphere inspired by the timeless heritage of Thebes."
+                          data-ar="استمتع بالمطبخ المصري الأصيل في أجواء تستلهم عظمة تراث طيبة الخالد.">
+        Experience authentic Egyptian cuisine in an atmosphere inspired by the timeless heritage of Thebes.
+      </p>
+<div class="hero__cta">
+    <a href="#menu" class="btn btn--gold">Explore Our Menu</a>
+
+    <a href="#about" class="btn btn--ghost">Discover Our Story</a>
+
+    <a href="NIWT-IMN0.pdf"
+       target="_blank"
+       class="btn btn--gold">
+       View Brand Identity PDF
+    </a>
+</div>
+
+    <a href="#intro" class="hero__scroll" aria-label="Scroll down">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-text" data-en="SCROLL" data-ar="اسحب">SCROLL</span>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       INTRODUCTION  (restaurant introduction)
+       ============================================================ -->
+  <section id="intro" class="section intro">
+    <div class="container intro__grid">
+      <div class="intro__text reveal">
+        <p class="eyebrow" data-en="WELCOME TO NIWT-IMN" data-ar="أهلاً بكم في نيوت-إيمن">WELCOME TO NIWT-IMN</p>
+        <h2 class="section-title" data-en="Where Ancient Heritage Meets Modern Luxury"
+                                 data-ar="حيث يلتقي التراث العريق بالفخامة الحديثة">
+          Where Ancient Heritage Meets Modern Luxury
+        </h2>
+        <p class="section-lead" data-en="Nestled along the timeless Corniche of Luxor, NIWT-IMN is more than a restaurant — it is a journey through the soul of Ancient Egypt, served on plates of refined contemporary craft."
+                               data-ar="يقع نيوت-إيمن على كورنيش الأقصر الخالد، وهو أكثر من مجرد مطعم — إنه رحلة عبر روح مصر القديمة، تُقدَّم في أطباق من الحرفية المعاصرة الراقية.">
+          Nestled along the timeless Corniche of Luxor, NIWT-IMN is more than a restaurant — it is a journey through the soul of Ancient Egypt, served on plates of refined contemporary craft.
+        </p>
+        <p class="section-body" data-en="Our chefs reinterpret the recipes of the Pharaohs with European culinary discipline, while our dining hall — framed by columns carved with hieroglyphs — echoes the grandeur of Theban temples. Every detail, from the antique-gold cutlery to the lotus motifs on our plates, is designed to transport you."
+                                data-ar="يعيد طهاتنا تفسير وصفات الفراعنة بانضباط الطهي الأوروبي، بينما تعكس قاعة الطعام لدينا — المُؤطَّرة بأعمدة منقوشة بالهيروغليفية — عظمة المعابك الطيبية. كل تفصيل، من أدوات المائدة الذهبية القديمة إلى زخارف اللوتس على أطباقنا، صُمِّم ليأخذك في رحلة عبر الزمن.">
+          Our chefs reinterpret the recipes of the Pharaohs with European culinary discipline, while our dining hall — framed by columns carved with hieroglyphs — echoes the grandeur of Theban temples. Every detail, from the antique-gold cutlery to the lotus motifs on our plates, is designed to transport you.
+        </p>
+        <div class="intro__signature">
+          <span class="intro__signature-line"></span>
+          <span class="intro__signature-name" data-en="Chef Karim El-Sayed" data-ar="الشيف كريم السيد">Chef Karim El-Sayed</span>
+        </div>
+      </div>
+
+      <div class="intro__media reveal">
+        <div class="intro__media-main">
+          <img src="images/restaurant/interior-main.jpg" alt="NIWT-IMN main dining hall" />
+        </div>
+        <div class="intro__media-sub">
+          <img src="images/gallery/gallery-column-detail.jpg" alt="Egyptian column detail" />
+        </div>
+        <div class="intro__media-badge">
+          <span class="intro__media-badge-num">5000+</span>
+          <span class="intro__media-badge-label" data-en="Years of Inspiration" data-ar="عام من الإلهام">Years of Inspiration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FEATURED DISHES
+       ============================================================ -->
+  <section id="featured" class="section featured">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-en="SIGNATURE SELECTION" data-ar="الأطباق المميزة">SIGNATURE SELECTION</p>
+        <h2 class="section-title" data-en="Chef's Featured Dishes" data-ar="أطباق الشيف المميزة">Chef's Featured Dishes</h2>
+        <p class="section-lead" data-en="A curated tasting of our most beloved Egyptian recipes, refined with European technique."
+                               data-ar="مجموعة مختارة من أحب الوصفات المصرية إلى قلوبنا، مُكرَّرة بتقنية أوروبية.">
+          A curated tasting of our most beloved Egyptian recipes, refined with European technique.
+        </p>
+      </div>
+
+      <div class="featured__grid">
+        <article class="featured-card reveal">
+          <div class="featured-card__img">
+            <img src="images/food/featured-grilled-mixed-grill.jpg" alt="Mixed grill" />
+          </div>
+          <div class="featured-card__body">
+            <h3 data-en="Royal Mixed Grill" data-ar="المشاوي الملكية">Royal Mixed Grill</h3>
+            <p data-en="Lamb kofta, shish tawook and kebab over charcoal, with grilled tomatoes and tahini."
+               data-ar="كفتة لحم ضأن، شيش طاووق، وكباب على الفحم، مع الطماطم المشوية والطحينة.">
+              Lamb kofta, shish tawook and kebab over charcoal, with grilled tomatoes and tahini.
+            </p>
+            <div class="featured-card__price">450 EGP</div>
+          </div>
+        </article>
+
+        <article class="featured-card reveal">
+          <div class="featured-card__img">
+            <img src="images/food/featured-stuffed-pigeon.jpg" alt="Stuffed pigeon" />
+          </div>
+          <div class="featured-card__body">
+            <h3 data-en="Stuffed Hamam Pigeon" data-ar="حمام محشي">Stuffed Hamam Pigeon</h3>
+            <p data-en="A Pharaonic delicacy — pigeon stuffed with seasoned rice and pine nuts, roasted to gold."
+               data-ar="أكلة فرعونية — حمام محشي بأرز متبل وحبوب الصنوبر، مشوي حتى الذهبي.">
+              A Pharaonic delicacy — pigeon stuffed with seasoned rice and pine nuts, roasted to gold.
+            </p>
+            <div class="featured-card__price">320 EGP</div>
+          </div>
+        </article>
+
+        <article class="featured-card reveal">
+          <div class="featured-card__img">
+            <img src="images/food/featured-seafood-sayadeya.jpg" alt="Sayadeya fish" />
+          </div>
+          <div class="featured-card__body">
+            <h3 data-en="Nile Sayadeya" data-ar="صيادية النيل">Nile Sayadeya</h3>
+            <p data-en="Fresh Nile perch baked with caramelized onion rice and a deep spiced tomato fond."
+               data-ar="سمك بلطي نيلي طازج مع أرز بصل مكرمل ومرق طماطم متبل غني.">
+              Fresh Nile perch baked with caramelized onion rice and a deep spiced tomato fond.
+            </p>
+            <div class="featured-card__price">280 EGP</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DINING EXPERIENCE
+       ============================================================ -->
+  <section id="experience" class="section experience">
+    <div class="container experience__grid">
+      <div class="experience__media reveal">
+        <img src="images/restaurant/interior-private.jpg" alt="Private dining room" />
+      </div>
+      <div class="experience__text reveal">
+        <p class="eyebrow" data-en="THE EXPERIENCE" data-ar="التجربة">THE EXPERIENCE</p>
+        <h2 class="section-title" data-en="An Evening Among Columns of Stone"
+                                 data-ar="سهرة بين أعمدة من حجر">
+          An Evening Among Columns of Stone
+        </h2>
+        <p class="section-lead" data-en="Three dining environments, each with its own character — from the grand hall to the intimate private salon."
+                               data-ar="ثلاث بيئات طعام، لكل منها طابعها الخاص — من القاعة الكبرى إلى الصالون الخاص الحميم.">
+          Three dining environments, each with its own character — from the grand hall to the intimate private salon.
+        </p>
+        <ul class="experience__list">
+          <li>
+            <span class="experience__list-num">01</span>
+            <div>
+              <h4 data-en="The Grand Hall" data-ar="القاعة الكبرى">The Grand Hall</h4>
+              <p data-en="A vaulted salon framed by hieroglyph-carved columns, lit by warm candlelight."
+                 data-ar="صالة ذات سقف مقوس مؤطرة بأعمدة منقوشة بالهيروغليفية، مضاءة بضوء الشموع الدافئ.">A vaulted salon framed by hieroglyph-carved columns, lit by warm candlelight.</p>
+            </div>
+          </li>
+          <li>
+            <span class="experience__list-num">02</span>
+            <div>
+              <h4 data-en="The Private Salon" data-ar="الصالون الخاص">The Private Salon</h4>
+              <p data-en="An intimate room for private gatherings, with carved stone walls and a single candlelit table."
+                 data-ar="غرفة حميمية للتجمعات الخاصة، بجدران حجرية منحوتة وطاولة واحدة مضاءة بالشموع.">An intimate room for private gatherings, with carved stone walls and a single candlelit table.</p>
+            </div>
+          </li>
+          <li>
+            <span class="experience__list-num">03</span>
+            <div>
+              <h4 data-en="The Lotus Lounge" data-ar="صالون اللوتس">The Lotus Lounge</h4>
+              <p data-en="A velvet-cornered lounge bar for aperitifs and Egyptian-inflected cocktails."
+                 data-ar="صالون بار بزوايا مخملية للمقبلات وكوكتيلات بنكهة مصرية.">A velvet-cornered lounge bar for aperitifs and Egyptian-inflected cocktails.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ARCHITECTURE  (parallax band)
+       ============================================================ -->
+  <section id="architecture" class="architecture" style="background-image:url('images/restaurant/exterior.jpg');">
+    <div class="architecture__overlay"></div>
+    <div class="architecture__content reveal">
+      <p class="eyebrow eyebrow--light" data-en="THE ARCHITECTURE" data-ar="العمارة">THE ARCHITECTURE</p>
+      <h2 class="section-title section-title--light" data-en="Built in the Shadow of Thebes"
+                                                data-ar="بُنيت في ظل طيبة">
+        Built in the Shadow of Thebes
+      </h2>
+      <p class="section-lead section-lead--light" data-en="Our facade echoes the temple gates of Karnak, our columns bear the cartouches of forgotten kings, and our halls are lit as the sanctuaries were — by flame, not bulb."
+                                                data-ar="واجهتنا تُحاكي بوابات معبد الكرنك، أعمدتنا تحمل خراطيش ملوك منسيين، وقاعاتنا مضاءة كما كانت الملاذات — باللهب، لا بالمصابيح.">
+        Our facade echoes the temple gates of Karnak, our columns bear the cartouches of forgotten kings, and our halls are lit as the sanctuaries were — by flame, not bulb.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT PREVIEW  → links to #about
+       ============================================================ -->
+  <section id="about-preview" class="section about-preview">
+    <div class="container about-preview__grid">
+      <div class="about-preview__media reveal">
+        <img src="images/backgrounds/about-story.jpg" alt="Atmosphere" />
+      </div>
+      <div class="about-preview__text reveal">
+        <p class="eyebrow" data-en="OUR STORY" data-ar="قصتنا">OUR STORY</p>
+        <h2 class="section-title" data-en="A Tribute to Five Thousand Years of Cuisine"
+                                 data-ar="تحية لخمسة آلاف عام من المطبخ">
+          A Tribute to Five Thousand Years of Cuisine
+        </h2>
+        <p class="section-body" data-en="From the breads and beers offered at the temples of Amun to the rich molokhia of Egyptian homes today, our menu is a thread drawn through millennia. NIWT-IMN — 'City of Iman' — was chosen as our name to honour the sacred city that cradled this cuisine."
+                                data-ar="من الخبز والجعة التي قُدِّمت في معابد آمون إلى الملوخية الغنية في البيوت المصرية اليوم، قائمتنا خيط يمتد عبر آلاف السنين. اُختير اسم نيوت-إيمن — 'مدينة إيمان' — تكريماً للمدينة المقدسة التي احتضنت هذا المطبخ.">
+          From the breads and beers offered at the temples of Amun to the rich molokhia of Egyptian homes today, our menu is a thread drawn through millennia. NIWT-IMN — 'City of Iman' — was chosen as our name to honour the sacred city that cradled this cuisine.
+        </p>
+        <a href="#about" class="link-arrow" data-en="Read our full story" data-ar="اقرأ قصتنا كاملة">
+          Read our full story <span class="link-arrow__icon">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALLERY PREVIEW  → links to #gallery
+       ============================================================ -->
+  <section id="gallery-preview" class="section gallery-preview">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-en="GLIMPSES" data-ar="لمحات">GLIMPSES</p>
+        <h2 class="section-title" data-en="Inside NIWT-IMN" data-ar="داخل نيوت-إيمن">Inside NIWT-IMN</h2>
+      </div>
+      <div class="gallery-preview__grid">
+        <a href="#gallery" class="gallery-preview__tile gallery-preview__tile--lg reveal">
+          <img src="images/restaurant/interior-bar.jpg" alt="Lounge bar" />
+        </a>
+        <a href="#gallery" class="gallery-preview__tile reveal">
+          <img src="images/gallery/gallery-table-setting.jpg" alt="Table setting" />
+        </a>
+        <a href="#gallery" class="gallery-preview__tile reveal">
+          <img src="images/gallery/gallery-lounge.jpg" alt="Lounge" />
+        </a>
+        <a href="#gallery" class="gallery-preview__tile gallery-preview__tile--wide reveal">
+          <img src="images/restaurant/entrance-detail.jpg" alt="Entrance detail" />
+        </a>
+        <a href="#gallery" class="gallery-preview__tile reveal">
+          <img src="images/gallery/gallery-staircase.jpg" alt="Staircase" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESERVATION CTA BAND
+       ============================================================ -->
+  <section id="reservation-cta" class="reservation-cta" style="background-image:url('images/backgrounds/reservation-bg.jpg');">
+    <div class="reservation-cta__overlay"></div>
+    <div class="reservation-cta__content reveal">
+      <p class="eyebrow eyebrow--light" data-en="RESERVE YOUR TABLE" data-ar="احجز طاولتك">RESERVE YOUR TABLE</p>
+      <h2 class="section-title section-title--light" data-en="An Evening Worth Crossing the Nile For"
+                                                data-ar="سهرة تستحق عبور النيل من أجلها">
+        An Evening Worth Crossing the Nile For
+      </h2>
+      <a href="#reservations" class="btn btn--gold" data-en="Book a Table" data-ar="احجز طاولة">Book a Table</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT (full)
+       ============================================================ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-en="ABOUT NIWT-IMN" data-ar="عن نيوت-إيمن">ABOUT NIWT-IMN</p>
+        <h2 class="section-title" data-en="Our Story, Our Soul" data-ar="قصتنا وروحنا">Our Story, Our Soul</h2>
+        <p class="section-lead" data-en="A luxury Egyptian restaurant where the heritage of Thebes is woven into every detail — from architecture to plate."
+                               data-ar="مطعم مصري فاخر حيث يُنسج تراث طيبة في كل تفصيل — من العمارة إلى الطبق.">
+          A luxury Egyptian restaurant where the heritage of Thebes is woven into every detail — from architecture to plate.
+        </p>
+      </div>
+
+      <div class="about__grid">
+        <article class="about-card reveal">
+          <div class="about-card__num">01</div>
+          <h3 data-en="Our Story" data-ar="قصتنا">Our Story</h3>
+          <p data-en="Founded on the Corniche of Luxor, NIWT-IMN was born from a single conviction: that Egyptian cuisine deserves the same reverence as the civilization that created it. Our founders — a chef, an architect and an Egyptologist — spent years studying temple inscriptions and family recipes before opening our doors."
+                 data-ar="تأسس نيوت-إيمن على كورنيش الأقصر، وُلد من قناعة واحدة: أن المطبخ المصري يستحق نفس الإجلال الذي تحظى به الحضارة التي صنعته. قضى مؤسسونا — طاهٍ ومعماري وعالم مصريات — سنوات في دراسة نقوش المعابك ووصفات العائلة قبل أن نفتح أبوابنا.">
+            Founded on the Corniche of Luxor, NIWT-IMN was born from a single conviction: that Egyptian cuisine deserves the same reverence as the civilization that created it. Our founders — a chef, an architect and an Egyptologist — spent years studying temple inscriptions and family recipes before opening our doors.
+          </p>
+        </article>
+
+        <article class="about-card reveal">
+          <div class="about-card__num">02</div>
+          <h3 data-en="Our Concept" data-ar="مفهومنا">Our Concept</h3>
+          <p data-en="We present Egyptian cuisine through the lens of European fine dining — composed plating, disciplined technique, attentive service — without losing the soul of the original dish. Every plate is recognizably Egyptian; every plate is unmistakably luxury."
+                 data-ar="نُقدِّم المطبخ المصري عبر عدسة الفاين داينينغ الأوروبي — ترتيب الطبق، تقنية منضبطة، خدمة متيقظة — دون أن نفقد روح الطبق الأصلي. كل طبق مصري بوضوح؛ وكل طبق فاخر بلا لبس.">
+            We present Egyptian cuisine through the lens of European fine dining — composed plating, disciplined technique, attentive service — without losing the soul of the original dish. Every plate is recognizably Egyptian; every plate is unmistakably luxury.
+          </p>
+        </article>
+
+        <article class="about-card reveal">
+          <div class="about-card__num">03</div>
+          <h3 data-en="Our Inspiration" data-ar="إلهامنا">Our Inspiration</h3>
+          <p data-en="The temples of Karnak and Luxor are a twenty-minute walk from our door. Their geometry, their play of light through columned halls, their hieroglyphs — all of this informs our design. We are not a theme restaurant; we are a restaurant in dialogue with its city."
+                 data-ar="معابد الكرنك والأقصر على بعد عشرين دقيقة سيراً من بابنا. هندستها، لعبها بالضوء عبر القاعات ذات الأعمدة، هيروغليفيتها — كل هذا يُشكِّل تصميمنا. نحن لسنا مطعماً ذا موضوع؛ نحن مطعم في حوار مع مدينته.">
+            The temples of Karnak and Luxor are a twenty-minute walk from our door. Their geometry, their play of light through columned halls, their hieroglyphs — all of this informs our design. We are not a theme restaurant; we are a restaurant in dialogue with its city.
+          </p>
+        </article>
+
+        <article class="about-card reveal">
+          <div class="about-card__num">04</div>
+          <h3 data-en="Ancient Egyptian Heritage" data-ar="التراث المصري القديم">Ancient Egyptian Heritage</h3>
+          <p data-en="From the lotus that crowned the columns of Philae to the breads still baked in rural Upper Egypt, we trace a continuous line of culinary and visual culture. Our decorative motifs are drawn from museum archives; our recipes from family notebooks."
+                 data-ar="من اللوتس الذي تَوَّج أعمدة فيلة إلى الخبز الذي لا يزال يُخبز في صعيد مصر، نرسم خطاً متصلاً من الثقافة الغذائية والبصرية. زخارفنا مستمدة من أرشيف المتاحف؛ وصفاتنا من دفاتر العائلات.">
+            From the lotus that crowned the columns of Philae to the breads still baked in rural Upper Egypt, we trace a continuous line of culinary and visual culture. Our decorative motifs are drawn from museum archives; our recipes from family notebooks.
+          </p>
+        </article>
+
+        <article class="about-card reveal">
+          <div class="about-card__num">05</div>
+          <h3 data-en="Traditional Egyptian Hospitality" data-ar="الكرم المصري التقليدي">Traditional Egyptian Hospitality</h3>
+          <p data-en="In Egypt, the guest is sacred. The Pharaohs offered bread and beer to every visitor; we offer the same spirit — though our cellar has grown richer. You will not leave our table hungry, in plate or in welcome."
+                 data-ar="في مصر، الضيف مقدَّس. قدَّم الفراعنة الخبز والجعة لكل زائر؛ نحن نُقدِّم الروح ذاتها — وإن أصبح قبو أشربتنا أغنى. لن تغادر طاولتنا جائعاً، لا في الطبق ولا في الترحيب.">
+            In Egypt, the guest is sacred. The Pharaohs offered bread and beer to every visitor; we offer the same spirit — though our cellar has grown richer. You will not leave our table hungry, in plate or in welcome.
+          </p>
+        </article>
+
+        <article class="about-card reveal">
+          <div class="about-card__num">06</div>
+          <h3 data-en="Our Dining Experience" data-ar="تجربة الطعام لدينا">Our Dining Experience</h3>
+          <p data-en="Three distinct spaces, one philosophy. The Grand Hall for ceremony, the Private Salon for intimacy, the Lotus Lounge for aperitifs. Each course arrives with a brief note from the chef — the story of the dish, its origin, its place in our culinary line."
+                 data-ar="ثلاث مساحات متميزة، فلسفة واحدة. القاعة الكبرى للمناسبات، الصالون الخاص للحميمية، صالون اللوتس للمقبلات. كل طبق يصحبه مختصر من الشيف — قصة الطبق، أصله، ومكانه في خطنا الطهوي.">
+            Three distinct spaces, one philosophy. The Grand Hall for ceremony, the Private Salon for intimacy, the Lotus Lounge for aperitifs. Each course arrives with a brief note from the chef — the story of the dish, its origin, its place in our culinary line.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MENU
+       - Categories: Appetizers, Soups, Main Dishes, Sandwiches, Desserts, Beverages
+       - Items rendered dynamically by script.js from MENU_DATA
+       - To edit dishes/prices, edit MENU_DATA in script.js
+       ============================================================ -->
+  <section id="menu" class="section menu">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-en="OUR MENU" data-ar="قائمتنا">OUR MENU</p>
+        <h2 class="section-title" data-en="The Table of Thebes" data-ar="مائدة طيبة">The Table of Thebes</h2>
+        <p class="section-lead" data-en="Authentic Egyptian dishes, plated with European precision. Prices in Egyptian Pounds (EGP)."
+                               data-ar="أطباق مصرية أصيلة، مُقدَّمة بدقة أوروبية. الأسعار بالجنيه المصري (ج.م).">
+          Authentic Egyptian dishes, plated with European precision. Prices in Egyptian Pounds (EGP).
+        </p>
+      </div>
+
+      <!-- Category filter -->
+      <div class="menu__filters reveal" id="menuFilters">
+        <button class="menu__filter is-active" data-cat="all"     data-en="All"          data-ar="الكل">All</button>
+        <button class="menu__filter"           data-cat="appetizers" data-en="Appetizers" data-ar="المقبلات">Appetizers</button>
+        <button class="menu__filter"           data-cat="soups"      data-en="Soups"      data-ar="الشوربات">Soups</button>
+        <button class="menu__filter"           data-cat="mains"      data-en="Main Dishes" data-ar="الأطباق الرئيسية">Main Dishes</button>
+        <button class="menu__filter"           data-cat="sandwiches" data-en="Sandwiches" data-ar="الساندويتشات">Sandwiches</button>
+        <button class="menu__filter"           data-cat="desserts"   data-en="Desserts"   data-ar="الحلويات">Desserts</button>
+        <button class="menu__filter"           data-cat="beverages"  data-en="Beverages"  data-ar="المشروبات">Beverages</button>
+      </div>
+
+      <!-- Cards rendered here by script.js -->
+      <div class="menu__grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALLERY (full) + Lightbox
+       ============================================================ -->
+  <section id="gallery" class="section gallery">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-en="GALLERY" data-ar="المعرض">GALLERY</p>
+        <h2 class="section-title" data-en="A Visual Walk Through NIWT-IMN" data-ar="جولة بصرية في نيوت-إيمن">A Visual Walk Through NIWT-IMN</h2>
+        <p class="section-lead" data-en="Click any image to view it in full."
+                               data-ar="اضغط على أي صورة لعرضها بالكامل.">
+          Click any image to view it in full.
+        </p>
+      </div>
+
+      <div class="gallery__grid" id="galleryGrid">
+        <figure class="gallery__item gallery__item--tall reveal">
+          <img src="images/restaurant/interior-main.jpg" alt="Main hall" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/gallery/gallery-column-detail.jpg" alt="Column detail" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/food/featured-grilled-mixed-grill.jpg" alt="Mixed grill" />
+        </figure>
+        <figure class="gallery__item gallery__item--wide reveal">
+          <img src="images/restaurant/exterior.jpg" alt="Exterior" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/gallery/gallery-table-setting.jpg" alt="Table setting" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/food/dessert-om-ali.jpg" alt="Om Ali" />
+        </figure>
+        <figure class="gallery__item gallery__item--tall reveal">
+          <img src="images/gallery/gallery-staircase.jpg" alt="Staircase" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/restaurant/interior-private.jpg" alt="Private salon" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/gallery/gallery-lounge.jpg" alt="Lounge" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/gallery/gallery-chef-plating.jpg" alt="Chef plating" />
+        </figure>
+        <figure class="gallery__item gallery__item--wide reveal">
+          <img src="images/restaurant/interior-bar.jpg" alt="Lounge bar" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="images/gallery/gallery-dessert-trio.jpg" alt="Dessert trio" />
+        </figure>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+      <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESERVATIONS
+       ============================================================ -->
+  <section id="reservations" class="section reservations">
+    <div class="container reservations__grid">
+      <div class="reservations__info reveal">
+        <p class="eyebrow" data-en="RESERVATIONS" data-ar="الحجز">RESERVATIONS</p>
+        <h2 class="section-title" data-en="Reserve Your Table" data-ar="احجز طاولتك">Reserve Your Table</h2>
+        <p class="section-body" data-en="We accept reservations for parties of up to twelve. For larger gatherings or private hire of the salon, please contact us directly."
+                                data-ar="نقبل الحجوزات لمجموعات حتى اثني عشر شخصاً. للتجمعات الأكبر أو حجز الصالون الخاص، يُرجى التواصل معنا مباشرة.">
+          We accept reservations for parties of up to twelve. For larger gatherings or private hire of the salon, please contact us directly.
+        </p>
+
+        <ul class="reservations__hours">
+          <li>
+            <span data-en="Lunch" data-ar="الغداء">Lunch</span>
+            <span>12:00 — 16:00</span>
+          </li>
+          <li>
+            <span data-en="Dinner" data-ar="العشاء">Dinner</span>
+            <span>18:00 — 00:00</span>
+          </li>
+          <li>
+            <span data-en="Lotus Lounge" data-ar="صالون اللوتس">Lotus Lounge</span>
+            <span>17:00 — 02:00</span>
+          </li>
+        </ul>
+
+        <p class="reservations__note" data-en="Note: this form is a front-end demo. To process real reservations, connect it to a booking backend or service such as Resy, OpenTable, or a custom API."
+                                      data-ar="ملاحظة: هذا النموذج تجريبي من الواجهة الأمامية. لمعالجة الحجوزات الفعلية، اربطه بخدمة حجز مثل Resy أو OpenTable أو واجهة برمجية خاصة.">
+          Note: this form is a front-end demo. To process real reservations, connect it to a booking backend or service such as Resy, OpenTable, or a custom API.
+        </p>
+      </div>
+
+      <form class="reservations__form reveal" id="reservationForm" novalidate>
+        <div class="form-row">
+          <label for="rName" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+          <input type="text" id="rName" name="name" required
+                 data-en-ph="Your full name" data-ar-ph="اسمك الكامل" placeholder="Your full name" />
+          <span class="form-error" data-en="Please enter your name." data-ar="يُرجى إدخال الاسم."></span>
+        </div>
+
+        <div class="form-row">
+          <label for="rEmail" data-en="Email" data-ar="البريد الإلكتروني">Email</label>
+          <input type="email" id="rEmail" name="email" required
+                 data-en-ph="you@example.com" data-ar-ph="you@example.com" placeholder="you@example.com" />
+          <span class="form-error" data-en="Please enter a valid email." data-ar="يُرجى إدخال بريد إلكتروني صالح."></span>
+        </div>
+
+        <div class="form-row">
+          <label for="rPhone" data-en="Phone Number" data-ar="رقم الهاتف">Phone Number</label>
+          <input type="tel" id="rPhone" name="phone" required
+                 data-en-ph="+20 ..." data-ar-ph="+20 ..." placeholder="+20 ..." />
+          <span class="form-error" data-en="Please enter a valid phone number." data-ar="يُرجى إدخال رقم هاتف صالح."></span>
+        </div>
+
+        <div class="form-row form-row--2">
+          <div>
+            <label for="rGuests" data-en="Number of Guests" data-ar="عدد الضيوف">Number of Guests</label>
+            <select id="rGuests" name="guests" required>
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+            </select>
+          </div>
+          <div>
+            <label for="rDate" data-en="Date" data-ar="التاريخ">Date</label>
+            <input type="date" id="rDate" name="date" required />
+            <span class="form-error" data-en="Please choose a date." data-ar="يُرجى اختيار التاريخ."></span>
+          </div>
+        </div>
+
+        <div class="form-row form-row--2">
+          <div>
+            <label for="rTime" data-en="Time" data-ar="الوقت">Time</label>
+            <select id="rTime" name="time" required>
+              <option value="12:00">12:00</option>
+              <option value="12:30">12:30</option>
+              <option value="13:00">13:00</option>
+              <option value="13:30">13:30</option>
+              <option value="14:00">14:00</option>
+              <option value="14:30">14:30</option>
+              <option value="15:00">15:00</option>
+              <option value="18:00">18:00</option>
+              <option value="18:30">18:30</option>
+              <option value="19:00" selected>19:00</option>
+              <option value="19:30">19:30</option>
+              <option value="20:00">20:00</option>
+              <option value="20:30">20:30</option>
+              <option value="21:00">21:00</option>
+              <option value="21:30">21:30</option>
+              <option value="22:00">22:00</option>
+            </select>
+          </div>
+          <div>
+            <label for="rRequests" data-en="Special Requests" data-ar="طلبات خاصة">Special Requests</label>
+            <input type="text" id="rRequests" name="requests"
+                   data-en-ph="Allergies, occasion, seating..." data-ar-ph="الحساسية، المناسبة، الجلوس..." placeholder="Allergies, occasion, seating..." />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn--gold btn--block" data-en="Confirm Reservation" data-ar="تأكيد الحجز">Confirm Reservation</button>
+
+        <!-- Success message -->
+        <div class="form-success" id="formSuccess" hidden>
+          <h4 data-en="Reservation Received" data-ar="تم استلام الحجز">Reservation Received</h4>
+          <p id="formSuccessText"></p>
+          <button type="button" class="btn btn--ghost" id="formReset" data-en="Make Another Reservation" data-ar="حجز آخر">Make Another Reservation</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       - Real confirmed details from brand materials would go here.
+       - Where info was not provided in upload, editable placeholders are used.
+       ============================================================ -->
+  <section id="contact" class="section contact">
+    <div class="container contact__grid">
+      <div class="contact__info reveal">
+        <p class="eyebrow" data-en="CONTACT" data-ar="اتصل بنا">CONTACT</p>
+        <h2 class="section-title" data-en="Visit NIWT-IMN" data-ar="زر نيوت-إيمن">Visit NIWT-IMN</h2>
+        <p class="section-body" data-en="On the Corniche of Luxor, a short walk from the temple of Luxor and a Nile boat ride from Karnak."
+                                data-ar="على كورنيش الأقصر، على بعد مشية قصيرة من معبد الأقصر وركوب قارب في النيل من الكرنك.">
+          On the Corniche of Luxor, a short walk from the temple of Luxor and a Nile boat ride from Karnak.
+        </p>
+
+        <ul class="contact__list">
+          <li>
+            <span class="contact__label" data-en="Address" data-ar="العنوان">Address</span>
+            <span class="contact__value">Luxor Corniche, Luxor, Egypt</span>
+          </li>
+          <li>
+            <span class="contact__label" data-en="Phone" data-ar="الهاتف">Phone</span>
+            <span class="contact__value"><a href="tel:+20952300000">+20 95 230 0000</a></span>
+          </li>
+          <li>
+            <span class="contact__label" data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+            <span class="contact__value"><a href="https://wa.me/201000000000">+20 100 000 0000</a></span>
+          </li>
+          <li>
+            <span class="contact__label" data-en="Email" data-ar="البريد">Email</span>
+            <span class="contact__value"><a href="mailto:reservations@niwtimn.com">reservations@niwtimn.com</a></span>
+          </li>
+          <li>
+            <span class="contact__label" data-en="Hours" data-ar="ساعات العمل">Hours</span>
+            <span class="contact__value" data-en="Daily · 12:00 — 00:00" data-ar="يومياً · 12:00 — 00:00">Daily · 12:00 — 00:00</span>
+          </li>
+        </ul>
+
+        <div class="contact__social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="TripAdvisor">TripAdvisor</a>
+        </div>
+      </div>
+
+      <div class="contact__map reveal">
+        <iframe
+          title="NIWT-IMN location"
+          src="https://www.google.com/maps?q=Luxor+Corniche,+Luxor,+Egypt&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="images/logo/niwt-imn-emblem.png" alt="NIWT-IMN" class="footer__logo" />
+        <p class="footer__name">NIWT-IMN</p>
+        <p class="footer__tagline" data-en="Egyptian Heritage Restaurant · Luxor" data-ar="مطعم التراث المصري · الأقصر">Egyptian Heritage Restaurant · Luxor</p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-en="Explore" data-ar="استكشف">Explore</h4>
+        <a href="#home"         data-en="Home"         data-ar="الرئيسية">Home</a>
+        <a href="#about"        data-en="About"        data-ar="من نحن">About</a>
+        <a href="#menu"         data-en="Menu"         data-ar="القائمة">Menu</a>
+        <a href="#gallery"      data-en="Gallery"      data-ar="المعرض">Gallery</a>
+        <a href="#reservations" data-en="Reservations" data-ar="الحجز">Reservations</a>
+        <a href="#contact"      data-en="Contact"      data-ar="اتصل بنا">Contact</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-en="Visit" data-ar="زيارة">Visit</h4>
+        <p>Luxor Corniche</p>
+        <p>Luxor, Egypt</p>
+        <p><a href="tel:+20952300000">+20 95 230 0000</a></p>
+        <p><a href="mailto:reservations@niwtimn.com">reservations@niwtimn.com</a></p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-en="Follow" data-ar="تابعنا">Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">TripAdvisor</a>
+        <a href="https://wa.me/201000000000">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> NIWT-IMN. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+        <p class="footer__credit" data-en="Egyptian Heritage · European Craft" data-ar="تراث مصري · حرفية أوروبية">Egyptian Heritage · European Craft</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPT ===== -->
+  <script src="script.js"></script>
+</body>
+</html>

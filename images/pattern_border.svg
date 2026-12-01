@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A66B32"/>
+      <stop offset="50%" stop-color="#E6B84F"/>
+      <stop offset="100%" stop-color="#A66B32"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#goldGrad)" stroke-width="1.2">
+    <path d="M0 20 L20 20"/>
+    <circle cx="28" cy="20" r="4" fill="url(#goldGrad)"/>
+    <path d="M32 20 L60 20"/>
+    <path d="M70 20 Q75 10 80 20 Q85 30 90 20"/>
+    <path d="M90 20 L120 20"/>
+    <circle cx="128" cy="20" r="4" fill="url(#goldGrad)"/>
+    <path d="M132 20 L160 20"/>
+    <path d="M170 20 Q175 10 180 20 Q185 30 190 20"/>
+    <path d="M190 20 L200 20"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="lotusG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E6B84F"/>
+      <stop offset="100%" stop-color="#A66B32"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#lotusG)" stroke="#D4A64A" stroke-width="0.8">
+    <!-- Center petal -->
+    <path d="M50 10 Q55 40 50 70 Q45 40 50 10 Z"/>
+    <!-- Side petals -->
+    <path d="M50 15 Q35 30 30 60 Q40 50 50 60 Q45 35 50 15 Z"/>
+    <path d="M50 15 Q65 30 70 60 Q60 50 50 60 Q55 35 50 15 Z"/>
+    <!-- Outer petals -->
+    <path d="M50 25 Q25 40 18 70 Q35 55 50 65 Z" opacity="0.85"/>
+    <path d="M50 25 Q75 40 82 70 Q65 55 50 65 Z" opacity="0.85"/>
+    <!-- Base water -->
+    <ellipse cx="50" cy="78" rx="32" ry="4" fill="#092B59" opacity="0.4"/>
+  </g>
+  <circle cx="50" cy="55" r="3" fill="#092B59"/>
+</svg>

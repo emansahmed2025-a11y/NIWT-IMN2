@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 400" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="colGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A66B32"/>
+      <stop offset="50%" stop-color="#E6B84F"/>
+      <stop offset="100%" stop-color="#A66B32"/>
+    </linearGradient>
+    <linearGradient id="colStone" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a2522"/>
+      <stop offset="50%" stop-color="#3d352f"/>
+      <stop offset="100%" stop-color="#2a2522"/>
+    </linearGradient>
+    <linearGradient id="colStoneV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a3e34"/>
+      <stop offset="50%" stop-color="#3d352f"/>
+      <stop offset="100%" stop-color="#2a2522"/>
+    </linearGradient>
+  </defs>
+  <!-- Base -->
+  <rect x="5" y="380" width="70" height="15" fill="url(#colStone)" stroke="#D4A64A" stroke-width="0.5"/>
+  <rect x="10" y="370" width="60" height="10" fill="url(#colStone)" stroke="#D4A64A" stroke-width="0.5"/>
+  <!-- Shaft (papyrus bundle style) -->
+  <rect x="20" y="60" width="40" height="310" fill="url(#colStoneV)" stroke="#D4A64A" stroke-width="0.5"/>
+  <!-- Vertical fluting lines -->
+  <line x1="28" y1="60" x2="28" y2="370" stroke="#D4A64A" stroke-width="0.6" opacity="0.7"/>
+  <line x1="36" y1="60" x2="36" y2="370" stroke="#D4A64A" stroke-width="0.6" opacity="0.7"/>
+  <line x1="44" y1="60" x2="44" y2="370" stroke="#D4A64A" stroke-width="0.6" opacity="0.7"/>
+  <line x1="52" y1="60" x2="52" y2="370" stroke="#D4A64A" stroke-width="0.6" opacity="0.7"/>
+  <!-- Capital (lotus/papyrus bell) -->
+  <path d="M15 60 Q20 30 40 25 Q60 30 65 60 Z" fill="url(#colStone)" stroke="#D4A64A" stroke-width="0.8"/>
+  <!-- Capital decoration -->
+  <path d="M20 50 Q25 35 40 32 Q55 35 60 50" fill="none" stroke="#E6B84F" stroke-width="0.8"/>
+  <!-- Abacus (top square block) -->
+  <rect x="12" y="15" width="56" height="10" fill="url(#colGold)" stroke="#092B59" stroke-width="0.5"/>
+  <!-- Top sun disc -->
+  <circle cx="40" cy="8" r="6" fill="url(#colGold)" stroke="#092B59" stroke-width="0.5"/>
+  <circle cx="40" cy="8" r="3" fill="#092B59"/>
+</svg>

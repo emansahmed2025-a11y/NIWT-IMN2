@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Egyptian cartouche-style decorative divider with ankhs and sun discs -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 30" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="goldG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A66B32"/>
+      <stop offset="50%" stop-color="#E6B84F"/>
+      <stop offset="100%" stop-color="#A66B32"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#goldG)" stroke-width="1">
+    <!-- Left line -->
+    <line x1="0" y1="15" x2="240" y2="15"/>
+    <!-- Cartouche (oval) -->
+    <ellipse cx="300" cy="15" rx="50" ry="11" fill="rgba(212,166,74,0.08)"/>
+    <line x1="300" y1="4" x2="300" y2="0"/>
+    <line x1="300" y1="26" x2="300" y2="30"/>
+    <!-- Ankh inside cartouche -->
+    <circle cx="300" cy="12" r="3" fill="url(#goldG)"/>
+    <line x1="300" y1="15" x2="300" y2="22" stroke-width="1.5"/>
+    <line x1="296" y1="18" x2="304" y2="18" stroke-width="1.5"/>
+    <!-- Right line -->
+    <line x1="360" y1="15" x2="600" y2="15"/>
+    <!-- Small sun discs -->
+    <circle cx="80" cy="15" r="2.5" fill="url(#goldG)"/>
+    <circle cx="520" cy="15" r="2.5" fill="url(#goldG)"/>
+    <circle cx="160" cy="15" r="2" fill="url(#goldG)"/>
+    <circle cx="440" cy="15" r="2" fill="url(#goldG)"/>
+  </g>
+</svg>
